@@ -1,0 +1,13 @@
+github_accounts.csv
+project_description.txt
+node_modules
+dist
+build
+.DS_Store
+.env
+.env.local
+.hardhat
+cache
+artifacts
+.next
+coverage
