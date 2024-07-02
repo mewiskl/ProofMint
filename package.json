@@ -1,0 +1,8 @@
+{
+  "name": "proofmint",
+  "private": true,
+  "workspaces": ["contracts", "backend", "frontend"],
+  "scripts": {
+    "test": "echo run tests in subpackages"
+  }
+}
