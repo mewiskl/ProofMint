@@ -102,3 +102,4 @@
 - Improvement 99: expanded docs and refined examples
 - Improvement 100: expanded docs and refined examples
 - Improvement 101: expanded docs and refined examples
+- Improvement 102: expanded docs and refined examples
