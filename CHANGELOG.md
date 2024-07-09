@@ -49,3 +49,4 @@
 - Improvement 46: expanded docs and refined examples
 - Improvement 47: expanded docs and refined examples
 - Improvement 48: expanded docs and refined examples
+- Improvement 49: expanded docs and refined examples
