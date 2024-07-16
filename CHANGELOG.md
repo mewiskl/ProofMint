@@ -51,3 +51,4 @@
 - Improvement 48: expanded docs and refined examples
 - Improvement 49: expanded docs and refined examples
 - Improvement 50: expanded docs and refined examples
+- Improvement 51: expanded docs and refined examples
