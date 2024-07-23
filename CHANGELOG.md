@@ -107,3 +107,4 @@
 - Improvement 104: expanded docs and refined examples
 - Improvement 105: expanded docs and refined examples
 - Improvement 106: expanded docs and refined examples
+- Improvement 107: expanded docs and refined examples
