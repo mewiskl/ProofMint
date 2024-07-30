@@ -1,3 +1,4 @@
 # Changelog
 
 - Initialize repository and base modules
+- Improvement 1: expanded docs and refined examples
