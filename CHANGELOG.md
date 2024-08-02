@@ -56,3 +56,4 @@
 - Improvement 53: expanded docs and refined examples
 - Improvement 54: expanded docs and refined examples
 - Improvement 55: expanded docs and refined examples
+- Improvement 56: expanded docs and refined examples
