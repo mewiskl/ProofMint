@@ -111,3 +111,4 @@
 - Improvement 108: expanded docs and refined examples
 - Improvement 109: expanded docs and refined examples
 - Improvement 110: expanded docs and refined examples
+- Improvement 111: expanded docs and refined examples
