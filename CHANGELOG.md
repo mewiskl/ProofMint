@@ -3,3 +3,4 @@
 - Initialize repository and base modules
 - Improvement 1: expanded docs and refined examples
 - Improvement 2: expanded docs and refined examples
+- Improvement 3: expanded docs and refined examples
