@@ -59,3 +59,4 @@
 - Improvement 56: expanded docs and refined examples
 - Improvement 57: expanded docs and refined examples
 - Improvement 58: expanded docs and refined examples
+- Improvement 59: expanded docs and refined examples
