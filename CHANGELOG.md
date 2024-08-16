@@ -6,3 +6,4 @@
 - Improvement 3: expanded docs and refined examples
 - Improvement 4: expanded docs and refined examples
 - Improvement 5: expanded docs and refined examples
+- Improvement 6: expanded docs and refined examples
