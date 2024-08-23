@@ -8,3 +8,4 @@
 - Improvement 5: expanded docs and refined examples
 - Improvement 6: expanded docs and refined examples
 - Improvement 7: expanded docs and refined examples
+- Improvement 8: expanded docs and refined examples
