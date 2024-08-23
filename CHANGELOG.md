@@ -62,3 +62,4 @@
 - Improvement 59: expanded docs and refined examples
 - Improvement 60: expanded docs and refined examples
 - Improvement 61: expanded docs and refined examples
+- Improvement 62: expanded docs and refined examples
