@@ -11,3 +11,4 @@
 - Improvement 8: expanded docs and refined examples
 - Improvement 9: expanded docs and refined examples
 - Improvement 10: expanded docs and refined examples
+- Improvement 11: expanded docs and refined examples
