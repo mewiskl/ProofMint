@@ -120,3 +120,4 @@
 - Improvement 117: expanded docs and refined examples
 - Improvement 118: expanded docs and refined examples
 - Improvement 119: expanded docs and refined examples
+- Improvement 120: expanded docs and refined examples
