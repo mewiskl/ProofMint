@@ -17,3 +17,4 @@
 - Improvement 14: expanded docs and refined examples
 - Improvement 15: expanded docs and refined examples
 - Improvement 16: expanded docs and refined examples
+- Improvement 17: expanded docs and refined examples
