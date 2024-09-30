@@ -19,3 +19,4 @@
 - Improvement 16: expanded docs and refined examples
 - Improvement 17: expanded docs and refined examples
 - Improvement 18: expanded docs and refined examples
+- Improvement 19: expanded docs and refined examples
