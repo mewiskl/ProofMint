@@ -74,3 +74,4 @@
 - Improvement 71: expanded docs and refined examples
 - Improvement 72: expanded docs and refined examples
 - Improvement 73: expanded docs and refined examples
+- Improvement 74: expanded docs and refined examples
