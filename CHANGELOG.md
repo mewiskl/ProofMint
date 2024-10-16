@@ -78,3 +78,4 @@
 - Improvement 75: expanded docs and refined examples
 - Improvement 76: expanded docs and refined examples
 - Improvement 77: expanded docs and refined examples
+- Improvement 78: expanded docs and refined examples
