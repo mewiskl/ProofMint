@@ -24,3 +24,4 @@
 - Improvement 21: expanded docs and refined examples
 - Improvement 22: expanded docs and refined examples
 - Improvement 23: expanded docs and refined examples
+- Improvement 24: expanded docs and refined examples
