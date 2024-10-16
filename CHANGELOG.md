@@ -132,3 +132,4 @@
 - Improvement 129: expanded docs and refined examples
 - Improvement 130: expanded docs and refined examples
 - Improvement 131: expanded docs and refined examples
+- Improvement 132: expanded docs and refined examples
