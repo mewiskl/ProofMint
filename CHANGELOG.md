@@ -84,3 +84,4 @@
 - Improvement 81: expanded docs and refined examples
 - Improvement 82: expanded docs and refined examples
 - Improvement 83: expanded docs and refined examples
+- Improvement 84: expanded docs and refined examples
