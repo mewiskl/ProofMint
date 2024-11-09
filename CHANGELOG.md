@@ -31,3 +31,4 @@
 - Improvement 28: expanded docs and refined examples
 - Improvement 29: expanded docs and refined examples
 - Improvement 30: expanded docs and refined examples
+- Improvement 31: expanded docs and refined examples
