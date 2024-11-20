@@ -88,3 +88,4 @@
 - Improvement 85: expanded docs and refined examples
 - Improvement 86: expanded docs and refined examples
 - Improvement 87: expanded docs and refined examples
+- Improvement 88: expanded docs and refined examples
