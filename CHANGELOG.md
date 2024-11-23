@@ -35,3 +35,4 @@
 - Improvement 32: expanded docs and refined examples
 - Improvement 33: expanded docs and refined examples
 - Improvement 34: expanded docs and refined examples
+- Improvement 35: expanded docs and refined examples
