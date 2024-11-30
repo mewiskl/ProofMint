@@ -37,3 +37,4 @@
 - Improvement 34: expanded docs and refined examples
 - Improvement 35: expanded docs and refined examples
 - Improvement 36: expanded docs and refined examples
+- Improvement 37: expanded docs and refined examples
