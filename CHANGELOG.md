@@ -92,3 +92,4 @@
 - Improvement 89: expanded docs and refined examples
 - Improvement 90: expanded docs and refined examples
 - Improvement 91: expanded docs and refined examples
+- Improvement 92: expanded docs and refined examples
