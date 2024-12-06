@@ -39,3 +39,4 @@
 - Improvement 36: expanded docs and refined examples
 - Improvement 37: expanded docs and refined examples
 - Improvement 38: expanded docs and refined examples
+- Improvement 39: expanded docs and refined examples
