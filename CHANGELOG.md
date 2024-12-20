@@ -43,3 +43,4 @@
 - Improvement 40: expanded docs and refined examples
 - Improvement 41: expanded docs and refined examples
 - Improvement 42: expanded docs and refined examples
+- Improvement 43: expanded docs and refined examples
