@@ -46,3 +46,4 @@
 - Improvement 43: expanded docs and refined examples
 - Improvement 44: expanded docs and refined examples
 - Improvement 45: expanded docs and refined examples
+- Improvement 46: expanded docs and refined examples
